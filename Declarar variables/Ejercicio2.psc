@@ -8,7 +8,7 @@ FinFuncion
 Funcion mensaje <- MostrarEdad(edad)
     Definir mensaje Como Cadena
 	
-    mensaje <- "Tienes " + ConvertirATexto(edad) + " años"
+    mensaje <- "Tienes " + ConvertirATexto(edad) + " aÃ±os"
 FinFuncion
 
 Algoritmo Ejercicio2
